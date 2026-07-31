@@ -43,20 +43,24 @@ Develop a Convolutional Neural Network (CNN) to automate the classification of p
 
 | Metric | Value |
 |---|---|
-| Test Accuracy | `_____` |
-| Precision | `_____` |
-| Recall | `_____` |
-| F1-Score | `_____` |
+| Test Accuracy | `0.8311` |
+| Precision | `0.8491` |
+| Recall | ` 0.8117` |
+| F1-Score | `0.8300` |
 
-- Confusion Matrix: see `Assignment-9.ipynb` output
-- Accuracy vs Epoch graph: see `Assignment-9.ipynb` output
-- Loss vs Epoch graph: see `Assignment-9.ipynb` output
+- Confusion Matrix: see `Figure_1` output
+- Accuracy vs Epoch graph: see `Figure_2` output
+- Loss vs Epoch graph: see `Figure_3` output
 
-**Observations:**
-1. *TODO*
-2. *TODO*
-3. *TODO*
-4. *TODO*
+Classification Report:
+               precision    recall  f1-score   support
+
+         Cat       0.81      0.85      0.83      2460
+         Dog       0.85      0.81      0.83      2538
+
+    accuracy                           0.83      4998
+   macro avg       0.83      0.83      0.83      4998
+weighted avg       0.83      0.83      0.83      4998
 
 ## Conclusion
-*(Insert your 100–150 word conclusion from the notebook here — cover key findings, the importance of convolution and pooling layers, one advantage of CNN over ANN for image classification, and one limitation of CNN.)*
+*The CNN model achieved a test accuracy of 83.11%, with precision of 0.8491, recall of 0.8117, and F1-score of 0.8300, demonstrating reliable performance in distinguishing cats from dogs. The accuracy vs epoch and loss vs epoch graphs show the training accuracy climbing to nearly 99% while validation accuracy plateaued around 83%, and validation loss began rising after epoch 4, indicating the model started overfitting to the training data in later epochs. Convolutional layers were essential for automatically learning spatial features like edges, textures, and shapes directly from pixel data, while pooling layers reduced spatial dimensions, lowering computation and helping the model generalize better. A key advantage of CNNs over traditional ANNs is their ability to preserve spatial relationships between pixels through local receptive fields, rather than flattening images into unstructured vectors. However, a notable limitation is CNNs' tendency to overfit on smaller datasets without adequate regularization or data augmentation, as reflected in the diverging train/validation loss curves observed here.*
